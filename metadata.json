@@ -1,0 +1,6 @@
+{
+  "name": "Heures & Rapports d'Agents",
+  "description": "Outil de gestion des heures d'agents (supplémentaires, de nuit), génération de rapports PDF/Excel personnalisés et générateur de macros VBA / scripts Python sur-mesure.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
